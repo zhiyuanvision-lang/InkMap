@@ -32,9 +32,17 @@ jobs:
         run: |
           set -euo pipefail
           VERSION=$(jq -r '.version' server.json)
-          STATUS=$(curl -s -o /dev/null -w "%{http_code}" "https://registry.npmjs.org/inkmap-mcp/${VERSION}")
-          if [ "$STATUS" = "200" ]; then
-            echo "inkmap-mcp@${VERSION} is already on npm; skipping CI provenance publish."
+          PACKAGES=("inkmap-mcp" "dsh-inkmap" "dsh-plugin-inkmap" "dsh-markdown-mindmap")
+          MISSING=0
+          for PKG in "${PACKAGES[@]}"; do
+            STATUS=$(curl -s -o /dev/null -w "%{http_code}" "https://registry.npmjs.org/${PKG}/${VERSION}")
+            if [ "$STATUS" != "200" ]; then
+              MISSING=1
+              break
+            fi
+          done
+          if [ "$MISSING" = "0" ]; then
+            echo "All 4 npm packages at v${VERSION} are already on npm; skipping CI provenance publish."
             exit 0
           fi
           # Upgrade npm >= 11.5.1 so GitHub OIDC Trusted Publishing works without a static token
@@ -50,7 +58,8 @@ jobs:
             if gh release download "v${VERSION}" -R "${GITHUB_REPOSITORY}" -D /tmp/npm-tarballs \
               --pattern "inkmap-mcp-${VERSION}.tgz" \
               --pattern "dsh-inkmap-${VERSION}.tgz" \
-              --pattern "dsh-plugin-inkmap-${VERSION}.tgz" --clobber 2>/dev/null; then
+              --pattern "dsh-plugin-inkmap-${VERSION}.tgz" \
+              --pattern "dsh-markdown-mindmap-${VERSION}.tgz" --clobber 2>/dev/null; then
               READY=1
               break
             fi
@@ -60,14 +69,16 @@ jobs:
             echo "::warning::Release tarballs for v${VERSION} not attached yet; leaving npm publish to release-all.mjs fallback."
             exit 0
           fi
-          for PKG_TGZ in \
-            "/tmp/npm-tarballs/inkmap-mcp-${VERSION}.tgz" \
-            "/tmp/npm-tarballs/dsh-inkmap-${VERSION}.tgz" \
-            "/tmp/npm-tarballs/dsh-plugin-inkmap-${VERSION}.tgz"; do
+          for PKG in "${PACKAGES[@]}"; do
+            STATUS=$(curl -s -o /dev/null -w "%{http_code}" "https://registry.npmjs.org/${PKG}/${VERSION}")
+            if [ "$STATUS" = "200" ]; then
+              echo "${PKG}@${VERSION} is already on npm; skipping."
+              continue
+            fi
+            PKG_TGZ="/tmp/npm-tarballs/${PKG}-${VERSION}.tgz"
             echo "Publishing ${PKG_TGZ} with --provenance..."
             npm publish "${PKG_TGZ}" --provenance --access public || {
-              echo "::warning::CI provenance publish did not succeed (configure Trusted Publisher on npmjs.com or NPM_TOKEN secret); release-all.mjs will publish locally."
-              exit 0
+              echo "::warning::CI provenance publish for ${PKG}@${VERSION} did not succeed (configure Trusted Publisher on npmjs.com or NPM_TOKEN secret); release-all.mjs will publish locally."
             }
           done
 

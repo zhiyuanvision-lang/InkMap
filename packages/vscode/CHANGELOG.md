@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.3.23
+
+- **Redesigned Floating Glass Toolbar Across All Clients**: Upgraded the top toolbar across the browser editor, desktop app, VS Code, Cursor, DeepSeek Harness, Antigravity, Claude, Codex and WorkBuddy to a centered frosted-glass island with recessed segmented view/history controls (`[◫ Split | 📄 Source]`, `[↶ | ↷]`), icon-adorned layout & expand pills, a live theme color swatch dot, and a balanced two-deck responsive header for compact side panes with zero overlapping controls or orphan dividers.
+- **Improved Store Search Discovery & Polite Review Snoozing**: Expanded high-intent English and Chinese search keywords on VS Code Marketplace and Open VSX, added the **Inkmap: Rate Inkmap 5 Stars ⭐** command, and fixed premature one-shot silencing of the review prompt so choosing "Later" politely snoozes instead of permanently locking out future reminders.
+- **DeepSeek Harness `dsh-markdown-mindmap` Alias & CI Provenance Hardening**: Added the `dsh-markdown-mindmap` npm & GitHub Release package for `"markdown"` keyword discovery in DeepSeek Harness, with per-package Sigstore provenance publishing and full parity checks.
+
 ## 0.3.22
 
 - **Refined 3-Word Store Title & Pure Per-Language Summaries**: Streamlined the extension title to `Markdown Mindmap · Inkmap` (`Markdown 思维导图 · Inkmap`) with dedicated single-language English and Chinese summaries across all platforms for cleaner readability and higher `"markdown"` / `"mindmap"` search relevance.
