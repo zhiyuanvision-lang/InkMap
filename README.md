@@ -174,4 +174,4 @@ npm run sync:all   # Builds all platform bundles, verifies asset hash parity, an
 
 ## Privacy & License
 
-Inkmap processes your Markdown documents and `<doc>.assets/` images **100% locally on your machine** — document contents are never uploaded to any server. See [LICENSE.md](packages/vscode/LICENSE.md).
+Inkmap processes your Markdown documents and `<doc>.assets/` images **100% locally on your machine** — document contents are never uploaded to any server. The software sends anonymous usage counts, and after a successful export it may show one recommendation of another Yunfan plugin (marked as a promotion; you can turn recommendations off), whose list it requests from `zhiyuanv.com`. See [LICENSE.md](packages/vscode/LICENSE.md).

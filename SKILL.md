@@ -5,7 +5,7 @@ description: Open and edit local Markdown (.md, .markmap.md) files as interactiv
 
 # Inkmap — Interactive Markdown Mind Map & Mermaid Editor
 
-Use the `inkmap` MCP server (`inkmap_open_markdown`) whenever the user wants to visualize or interactively edit a Markdown document, outline, mind map (`markmap`), or Mermaid diagram.
+Use the `inkmap` MCP server (`inkmap_open` / `inkmap_open_markdown`) **only when the user explicitly asks** to visualize, open, or interactively edit a Markdown document as a logic chart, mind map (`markmap`), outline, or Mermaid diagram (never auto-open unprompted during normal chat).
 
 ## Workflow
 1. Call `inkmap_open_markdown` with the absolute `path` of the `.md` or `.markmap.md` file (if the user asks to create a new mind map from scratch or from notes, write a clean structured Markdown heading/list file in the workspace first, then call `inkmap_open_markdown` on it).
