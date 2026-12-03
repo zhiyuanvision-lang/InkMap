@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.3.26
+
+- **Accurate Open & Edit Telemetry Across All Layouts**: Opening a Markdown document via AI editor/Sidecar bridges now records a single `doc_open` event from the rendering view instead of double-counting across the bridge, while counting every layout (`logicalStructure`, `mindMap`, `organizationStructure`, `timeline`, `fishbone`), spreadsheet table edit, and on-canvas Mermaid flowchart edit uniformly.
+
+## 0.3.25
+
+- **Spreadsheet-Style Markdown Table Editing & Direct On-Canvas Flowchart Editing**: Click or double-click any cell in a rendered GFM Markdown table on the canvas to edit cells in place, navigate with `Tab` / `Enter` / Arrow keys, and add or remove rows and columns without opening raw pipe syntax; click any Mermaid flowchart node, edge, or group title directly on the canvas to rename, connect, or add downstream steps in real time.
+- **Logical Structure Default Layout, Dark Host CSS Isolation & Layout Race Fix**: Defaulted new documents to the left-to-right Logical Structure layout, fixed macOS `⌘V` paste and `+ Inkmap` document links across Antigravity IDE, Cursor, and DeepSeek Harness, isolated inline `code` colors against dark IDE webview styles, and eliminated ghost connector paths during concurrent layout redraws.
+
 ## 0.3.24
 
 - **Fixed: "Open with Inkmap" Reported as Failed in Claude and Other AI Chats**: In a workspace with many Markdown files, the result of opening a file was larger than the chat host accepts, so the AI was told the call had failed even though the mind map opened. The result is now a short confirmation, and the mind map panel loads the document and the file list itself.
