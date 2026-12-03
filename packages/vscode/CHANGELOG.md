@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.3.27
+
+- **Pro Accounts Stay Signed In**: A signed-in session now lasts 30 days from its last use instead of 30 days from sign-in, and if the server briefly rejects a session while you were recently verified as Pro, Inkmap keeps Pro and asks you to sign in again instead of locking you out.
+- **WeChat QR Refresh & Account Switching Fixes**: Refreshing an expired WeChat QR code restarts the purchase instead of doing nothing, starting a purchase while signed in no longer signs other editors out if you abandon it, and switching accounts never carries the previous account's Pro over.
+- **Mac App Store: Refunds Honoured**: The Mac App Store build now takes StoreKit 2 as the source of truth, so a refunded or revoked purchase ends Pro on every device.
+
 ## 0.3.26
 
 - **Accurate Open & Edit Telemetry Across All Layouts**: Opening a Markdown document via AI editor/Sidecar bridges now records a single `doc_open` event from the rendering view instead of double-counting across the bridge, while counting every layout (`logicalStructure`, `mindMap`, `organizationStructure`, `timeline`, `fishbone`), spreadsheet table edit, and on-canvas Mermaid flowchart edit uniformly.

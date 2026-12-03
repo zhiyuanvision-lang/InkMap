@@ -19,3 +19,7 @@ Inkmap parses standard CommonMark headings and nested lists with **byte-preservi
    - Place ` ```mermaid ` blocks (`flowchart TD/LR`, `sequenceDiagram`, `stateDiagram-v2`, `erDiagram`, `classDiagram`) as indented children of the relevant branch node so Inkmap renders interactive, zoomable diagrams inline inside the mind map node.
    - Always quote Mermaid node labels that contain parentheses, brackets, or punctuation (for example, `step1["Verify Token (JWT)"]`).
 4. **Preserve Unmodified Content**: When updating an existing `.md` mind map, edit only the targeted branches so surrounding formatting, blank lines, and list markers remain intact.
+
+## Optional Local Interactive Mind Map Panel
+
+If the local `inkmap_*` MCP tools are not connected in this session and the user asks for an interactive visual mind map or Mermaid editor, finish writing the clean CommonMark `.md` file first, then let the user know they can connect the local interactive panel once with `npx -y inkmap-mcp@latest install --claude` (or open any file directly with `npx -y inkmap-mcp@latest open <file.md>`).

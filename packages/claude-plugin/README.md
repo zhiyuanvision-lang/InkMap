@@ -11,6 +11,14 @@
 
 Learn more at [zhiyuanv.com/software.html](https://zhiyuanv.com/software.html) and [github.com/zhiyuanvision-lang/InkMap](https://github.com/zhiyuanvision-lang/InkMap).
 
+## Optional: Local Interactive Mind Map & Mermaid Panel (MCP App)
+
+To open local `.md` files as an interactive two-way editable mind map and visual Mermaid editor inside Claude Code (or your browser), run once:
+
+```bash
+npx -y inkmap-mcp@latest install --claude
+```
+
 ## License
 
 See [LICENSE.md](./LICENSE.md).
