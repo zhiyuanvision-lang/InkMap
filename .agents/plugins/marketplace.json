@@ -8,7 +8,7 @@
     {
       "name": "inkmap",
       "source": "./",
-      "version": "0.3.29",
+      "version": "0.3.30",
       "description": "Turn long, messy AI Markdown into a clear, editable mind map, visual Mermaid flowchart & clipboard paste-image (.assets/) MCP App."
     }
   ]

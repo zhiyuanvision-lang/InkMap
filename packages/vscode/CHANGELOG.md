@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.3.30
+
+- **Claude Directory Listing & Package Compliance**: Synced `displayName` (`Markdown Mindmap · Inkmap`) across Claude plugin manifests, scoped `packages/claude-plugin/LICENSE.md` to the zero-telemetry pure-Markdown Claude Skill package, and re-encoded `icon-512.png` to eliminate false-positive binary string matches during directory scans.
+
 ## 0.3.29
 
 - **Fixed: Repeated "Inkmap Pro Is Active" Toast on Every Open**: Opening a Markdown mind map while already signed in to Inkmap Pro no longer pops up the Pro activation toast every time; the notice now appears only when Pro is newly unlocked or explicitly restored.

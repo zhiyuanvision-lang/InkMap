@@ -19,6 +19,10 @@ To open local `.md` files as an interactive two-way editable mind map and visual
 npx -y inkmap-mcp@latest install --claude
 ```
 
+## Privacy & Local Processing
+
+100% local, zero-telemetry skill package: this Claude Directory skill ships only declarative Markdown authoring instructions, executes no background code, makes zero external network calls, and sends no usage data off-platform. Your Markdown documents, diagrams, and file paths stay strictly on your computer.
+
 ## License
 
 See [LICENSE.md](./LICENSE.md).
