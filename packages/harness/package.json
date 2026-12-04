@@ -1,6 +1,6 @@
 {
   "name": "dsh-inkmap",
-  "version": "0.3.30",
+  "version": "0.3.31",
   "description": "Markdown Mindmap & Mermaid Flowchart editor for DeepSeek Harness — 把 AI 生成的冗长复杂 Markdown (.md) 秒变条理清晰的双向可编辑思维导图、可视化 Mermaid 流程图与剪贴板贴图工作台。",
   "type": "module",
   "icon": "./icon.svg",

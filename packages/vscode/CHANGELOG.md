@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.3.31
+
+- **Claude Directory Policy Compliance**: Scoped `packages/claude-plugin/` to a pure CommonMark & Mermaid authoring skill linking to `zhiyuanv.com/inkmap.html` without undeclared local MCP server commands (`DP_TAG_BOUNCE` compliance).
+
 ## 0.3.30
 
 - **Claude Directory Listing & Package Compliance**: Synced `displayName` (`Markdown Mindmap · Inkmap`) across Claude plugin manifests, scoped `packages/claude-plugin/LICENSE.md` to the zero-telemetry pure-Markdown Claude Skill package, and re-encoded `icon-512.png` to eliminate false-positive binary string matches during directory scans.

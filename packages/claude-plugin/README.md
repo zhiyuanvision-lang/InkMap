@@ -1,23 +1,18 @@
-# Markdown Mindmap · Inkmap (for Claude Code & Claude Desktop)
+# Markdown Mindmap · Inkmap
 
 **Drowning in 500-line Claude-generated `PLAN.md` specs, PRDs, and architecture docs?**  
-**Inkmap** turns long, messy AI Markdown (`.md`, `.markmap.md`) into a **clear, byte-preserving two-way editable mind map** and **visual Mermaid flowchart workspace** inside **Claude Code** and **Claude Desktop**.
+**Inkmap** structures long, complex AI Markdown (`.md`, `.markmap.md`) into clean, byte-preserving mind-map hierarchies and visual Mermaid flowcharts.
 
 ## Key Capabilities
 
-- **Byte-Preserving Mind Map & Outline Authoring**: Structures complex technical architectures, brainstorms, PRDs, and study notes into clean CommonMark hierarchies that render interactively across 9 layouts (Mind Map, Logic Chart, Org Chart, Catalog, Timelines, and Fishbone).
-- **Visual Inline Mermaid Flowcharts & KaTeX Math**: Embeds Mermaid flowcharts, sequence diagrams, state machines, Markdown tables, and KaTeX formulas directly inside mind map nodes — with direct click-to-edit flowchart nodes, connections, and shapes in the Inkmap diagram viewer.
-- **Cross-Platform Markdown Compatibility**: Uses standard plain-text CommonMark files (`.md`, `.markmap.md`) and relative `<document>.assets/` image folders that stay 100% compatible with Git, Markdown editors, and the Inkmap desktop and browser workspaces.
+- **Byte-Preserving Mind Map & Outline Authoring**: Structures complex technical architectures, brainstorms, PRDs, and study notes into clean CommonMark hierarchies compatible with 9 visual layouts (Mind Map, Logic Chart, Org Chart, Catalog, Timelines, and Fishbone).
+- **Inline Mermaid Flowcharts & KaTeX Math**: Embeds properly quoted Mermaid flowcharts, sequence diagrams, state machines, GFM tables, and KaTeX formulas directly beneath mind-map branch nodes.
+- **Cross-Platform Markdown Compatibility**: Uses standard plain-text CommonMark files (`.md`, `.markmap.md`) and relative `<document>.assets/` image folders that stay 100% compatible with Git and Markdown workspaces.
 
-Learn more at [zhiyuanv.com/software.html](https://zhiyuanv.com/software.html) and [github.com/zhiyuanvision-lang/InkMap](https://github.com/zhiyuanvision-lang/InkMap).
+## Documentation & Guides
 
-## Optional: Local Interactive Mind Map & Mermaid Panel (MCP App)
-
-To open local `.md` files as an interactive two-way editable mind map and visual Mermaid editor inside Claude Code (or your browser), run once:
-
-```bash
-npx -y inkmap-mcp@latest install --claude
-```
+- **Product Guide & Documentation**: [zhiyuanv.com/inkmap.html](https://zhiyuanv.com/inkmap.html)
+- **Repository & Releases**: [github.com/zhiyuanvision-lang/InkMap](https://github.com/zhiyuanvision-lang/InkMap)
 
 ## Privacy & Local Processing
 

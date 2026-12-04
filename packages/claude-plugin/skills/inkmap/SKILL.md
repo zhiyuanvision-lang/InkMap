@@ -1,6 +1,6 @@
 ---
 name: inkmap
-description: Author, structure, and interactively edit Markdown (.md, .markmap.md) mind maps (Markmap), XMind-style outlines, and Mermaid flowcharts with byte-preserving structure. Use whenever the user asks to create, organize, brainstorm, or visualize a mind map, outline, architecture diagram, flowchart, 思维导图, 脑图, 大纲, 流程图, or 架构图.
+description: Author, structure, and refine Markdown (.md, .markmap.md) mind maps (Markmap), XMind-style outlines, and Mermaid flowcharts with byte-preserving structure. Use whenever the user asks to create, organize, brainstorm, or visualize a mind map, outline, architecture diagram, flowchart, 思维导图, 脑图, 大纲, 流程图, or 架构图.
 ---
 
 # Inkmap — Markdown Mind Map & Mermaid Flowchart Workflow
@@ -16,10 +16,10 @@ Inkmap parses standard CommonMark headings and nested lists with **byte-preservi
    - Use `##` / `###` headings for major branches and nested `- ` or `1. ` list items for deeper leaf nodes (3–5 levels deep, 3–7 sibling items per branch for optimal visual clarity).
    - Keep node labels concise (one clear phrase per bullet); attach rich details as indented continuation blocks (tables, KaTeX math `$...$` / `$$...$$`, or fenced code/Mermaid blocks) directly beneath the bullet item.
 3. **Embedded Mermaid Diagrams**:
-   - Place ` ```mermaid ` blocks (`flowchart TD/LR`, `sequenceDiagram`, `stateDiagram-v2`, `erDiagram`, `classDiagram`) as indented children of the relevant branch node so Inkmap renders interactive, zoomable diagrams inline inside the mind map node.
+   - Place ` ```mermaid ` blocks (`flowchart TD/LR`, `sequenceDiagram`, `stateDiagram-v2`, `erDiagram`, `classDiagram`) as indented children of the relevant branch node so diagrams render inline inside that branch.
    - Always quote Mermaid node labels that contain parentheses, brackets, or punctuation (for example, `step1["Verify Token (JWT)"]`).
 4. **Preserve Unmodified Content**: When updating an existing `.md` mind map, edit only the targeted branches so surrounding formatting, blank lines, and list markers remain intact.
 
-## Optional Local Interactive Mind Map Panel
+## Documentation
 
-If the local `inkmap_*` MCP tools are not connected in this session and the user asks for an interactive visual mind map or Mermaid editor, finish writing the clean CommonMark `.md` file first, then let the user know they can connect the local interactive panel once with `npx -y inkmap-mcp@latest install --claude` (or open any file directly with `npx -y inkmap-mcp@latest open <file.md>`).
+Full format reference and workspace documentation: https://zhiyuanv.com/inkmap.html
