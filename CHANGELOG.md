@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.3.28
+
+- **Get Started Walkthrough & Section CodeLenses**: A three-step Get Started walkthrough in VS Code and Cursor, and CodeLenses above every Markdown table and Mermaid diagram that open Inkmap right at that section (edit the table like a spreadsheet, or the flowchart on the canvas).
+- **Inkmap as the Default .md Editor, Only If You Want It**: New commands to make Inkmap the default editor for `.md` files and to restore the text editor; they change only your user settings, never copy one workspace's settings into another, and tell you when a workspace setting takes precedence. After you have opened a few maps, Inkmap offers this once.
+- **Optional Auto Side-by-Side**: Turn on `inkmap.autoOpenToSide` (or run "Toggle Auto-Open Mind Map Beside Markdown") to show the map beside every Markdown file you open. It skips diff views and leaves a file alone once you close its map.
+- **Opening from the Markdown Preview Picks the Right File**: Opening Inkmap from VS Code's Markdown preview now asks the Markdown extension which file the preview shows, so a `README.md` in another folder is never opened by mistake.
+- **New Shortcut `Ctrl+K G` / `⌘K G`**: Opens the current Markdown file in Inkmap; the old `Ctrl+Alt+M` clashed with AltGr typing on European Windows keyboards.
+
 ## 0.3.27
 
 - **Pro Accounts Stay Signed In**: A signed-in session now lasts 30 days from its last use instead of 30 days from sign-in, and if the server briefly rejects a session while you were recently verified as Pro, Inkmap keeps Pro and asks you to sign in again instead of locking you out.
