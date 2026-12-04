@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.3.29
+
+- **Fixed: Repeated "Inkmap Pro Is Active" Toast on Every Open**: Opening a Markdown mind map while already signed in to Inkmap Pro no longer pops up the Pro activation toast every time; the notice now appears only when Pro is newly unlocked or explicitly restored.
+
 ## 0.3.28
 
 - **Get Started Walkthrough & Section CodeLenses**: A three-step Get Started walkthrough in VS Code and Cursor, and CodeLenses above every Markdown table and Mermaid diagram that open Inkmap right at that section (edit the table like a spreadsheet, or the flowchart on the canvas).
