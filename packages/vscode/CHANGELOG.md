@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.3.32
+
+- **Zero-File Interactive Welcome Demo Across Hosts**: Added a 1-click interactive welcome mind map (with editable GFM spreadsheet table and Mermaid flowchart) in empty workspaces, DeepSeek Harness right sidebar, MCP App / Codex, and VS Code so you can try Inkmap in 10 seconds with zero `.md` setup.
+- **Personalized Trial-Expiry Value Recap & Contextual Upgrade**: Added local usage recap (`opens` & `edits`) to the Pro upgrade card and account panel, plus gentle trial-ending / expired status bar cues and region-isolated lifetime pricing (`¥29.9` / `$15`).
+
 ## 0.3.31
 
 - **Claude Directory Policy Compliance**: Scoped `packages/claude-plugin/` to a pure CommonMark & Mermaid authoring skill linking to `zhiyuanv.com/inkmap.html` without undeclared local MCP server commands (`DP_TAG_BOUNCE` compliance).

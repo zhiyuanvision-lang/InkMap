@@ -6,14 +6,14 @@
   },
   "metadata": {
     "description": "Turn long, messy AI Markdown into a clear, editable mind map, visual Mermaid flowchart & clipboard paste-image (.assets/) MCP App.",
-    "version": "0.3.31"
+    "version": "0.3.32"
   },
   "plugins": [
     {
       "name": "inkmap",
       "source": "./packages/claude-plugin",
       "description": "Turn long, messy AI Markdown into a clear, editable mind map, visual Mermaid flowchart & clipboard paste-image (.assets/) MCP App.",
-      "version": "0.3.31",
+      "version": "0.3.32",
       "author": {
         "name": "Zhiyuan Vision",
         "email": "contact@zhiyuanv.com"
