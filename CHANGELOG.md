@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.3.35
+
+- **DeepSeek Harness: Open Outside-Workspace & Built-In `app.asar` Skill Markdown Files**: Clicking `+ Inkmap` (or the preview toolbar button) on local Markdown files outside the current workspace—including `~/...` home-abbreviated paths, `/tmp/...` deliverables, and built-in DeepSeek Harness preset skills inside Electron `app.asar`—now opens their interactive mind map cleanly instead of showing a workspace-only error. Read-only archive files load in an interactive in-memory session (avoiding `ENOTDIR` / `EROFS`), while directory listings remain strictly confined to the active workspace and truncated ellipsis labels or escaping symlinks remain blocked.
+- **Google Antigravity Marketplace & Multi-Directory Release Alignment**: Added native `.antigravity-plugin/plugin.json` v1 schema manifest and root `mcp_config.json` to the public plugin repository (`agy plugin validate` zero-warning compliant) alongside version-synced WorkBuddy Connector, WorkBuddy Skill, and Qoder single-skill archives.
+
 ## 0.3.34
 
 - **Antigravity: `+ Inkmap` Opens the Mind Map, Not the Artifact Preview**: Clicking `+ Inkmap` after a conversation artifact (`walkthrough.md`, `implementation_plan.md`) in Antigravity IDE now opens the Inkmap mind map instead of Antigravity's built-in Markdown preview. Links route through a local relay file (`~/.inkmap/open.md?path=…`), and Inkmap's toolbar button, shortcut and "Reopen Editor With" now work on Antigravity artifact preview tabs too, always editing the real file on disk.
