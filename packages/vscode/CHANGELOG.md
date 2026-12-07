@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.3.34
+
+- **Antigravity: `+ Inkmap` Opens the Mind Map, Not the Artifact Preview**: Clicking `+ Inkmap` after a conversation artifact (`walkthrough.md`, `implementation_plan.md`) in Antigravity IDE now opens the Inkmap mind map instead of Antigravity's built-in Markdown preview. Links route through a local relay file (`~/.inkmap/open.md?path=…`), and Inkmap's toolbar button, shortcut and "Reopen Editor With" now work on Antigravity artifact preview tabs too, always editing the real file on disk.
+- **DeepSeek Harness: Quick-Open in the Real File Tree**: The "Map" button now appears on `.md` rows of Harness's workspace file tree, `+ Inkmap` also appears on multi-file links in tool steps, and no button is added inside the message composer or on home-abbreviated paths outside the workspace.
+- **Fixed: Installing Inkmap Could Stop a Fresh DeepSeek Harness from Starting**: Adding the Inkmap plugin index to a new Harness profile no longer leaves an invalid `cordis.patch.yml`.
+
 ## 0.3.33
 
 - **Instant DeepSeek Harness Welcome Pill on Launch**: Fixed the first-run welcome pill in DeepSeek Harness so new users can open the interactive starter mind map in 1 click right from the home screen before opening any conversation session.
