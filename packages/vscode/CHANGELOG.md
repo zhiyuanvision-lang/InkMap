@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.3.33
+
+- **Instant DeepSeek Harness Welcome Pill on Launch**: Fixed the first-run welcome pill in DeepSeek Harness so new users can open the interactive starter mind map in 1 click right from the home screen before opening any conversation session.
+- **Accurate Open & Edit Session Telemetry**: Separated built-in starter demo opens (`demo_open`) from real Markdown file opens (`doc_open`), deduplicated repeated panel reloads on the same document, and coalesced rapid 400ms auto-saves into clean editing sessions across VS Code, Cursor, DeepSeek Harness, MCP App, and Antigravity.
+
 ## 0.3.32
 
 - **Zero-File Interactive Welcome Demo Across Hosts**: Added a 1-click interactive welcome mind map (with editable GFM spreadsheet table and Mermaid flowchart) in empty workspaces, DeepSeek Harness right sidebar, MCP App / Codex, and VS Code so you can try Inkmap in 10 seconds with zero `.md` setup.
