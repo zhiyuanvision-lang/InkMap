@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "inkmap": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "inkmap-mcp@0.3.34",
+        "mcp"
+      ]
+    }
+  }
+}
