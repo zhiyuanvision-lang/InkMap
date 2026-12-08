@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.3.36
+
+- **A home page of its own**: the project page and desktop download links now point to https://www.zhiyuanv.com/inkmap.html.
+
 ## 0.3.35
 
 - **DeepSeek Harness: Open Outside-Workspace & Built-In `app.asar` Skill Markdown Files**: Clicking `+ Inkmap` (or the preview toolbar button) on local Markdown files outside the current workspace—including `~/...` home-abbreviated paths, `/tmp/...` deliverables, and built-in DeepSeek Harness preset skills inside Electron `app.asar`—now opens their interactive mind map cleanly instead of showing a workspace-only error. Read-only archive files load in an interactive in-memory session (avoiding `ENOTDIR` / `EROFS`), while directory listings remain strictly confined to the active workspace and truncated ellipsis labels or escaping symlinks remain blocked.

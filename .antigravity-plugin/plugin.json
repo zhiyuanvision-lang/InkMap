@@ -2,7 +2,7 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "inkmap",
   "displayName": "Markdown Mindmap · Inkmap",
-  "version": "0.3.35",
+  "version": "0.3.36",
   "description": "Turn long, messy AI Markdown into a clear, editable mind map, visual Mermaid flowchart & clipboard paste-image (.assets/) MCP App.",
   "logo": "./packages/vscode/images/icon.png",
   "suggestedPrompts": [
@@ -14,7 +14,7 @@
     "email": "contact@zhiyuanv.com",
     "url": "https://zhiyuanv.com"
   },
-  "homepage": "https://zhiyuanv.com/software.html",
+  "homepage": "https://zhiyuanv.com/inkmap.html",
   "repository": "https://github.com/zhiyuanvision-lang/InkMap",
   "license": "SEE LICENSE IN LICENSE.md",
   "keywords": [

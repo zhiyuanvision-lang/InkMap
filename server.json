@@ -3,8 +3,8 @@
   "name": "io.github.zhiyuanvision-lang/inkmap-markdown-mindmap-markmap",
   "title": "Markdown Mindmap · Inkmap",
   "description": "Turn long, messy AI Markdown into a clear, editable mind map & visual Mermaid flowchart.",
-  "version": "0.3.35",
-  "websiteUrl": "https://zhiyuanv.com/software.html",
+  "version": "0.3.36",
+  "websiteUrl": "https://zhiyuanv.com/inkmap.html",
   "icons": [
     {
       "src": "https://raw.githubusercontent.com/zhiyuanvision-lang/InkMap/main/packages/vscode/images/icon.png",
@@ -22,7 +22,7 @@
     {
       "registryType": "npm",
       "identifier": "inkmap-mcp",
-      "version": "0.3.35",
+      "version": "0.3.36",
       "transport": {
         "type": "stdio"
       },

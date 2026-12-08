@@ -38,4 +38,4 @@
 | **上下调整节点顺序** | `⌘↑` / `⌘↓` (`Alt+↑` / `Alt+↓`) | **全图查找与批量替换** | `⌘F` (`Ctrl+F`) |
 | **删除 / 拖拽重组** | `Backspace` / 鼠标拖拽 | **立即保存 / 撤销重做** | `⌘S` / `⌘Z` / `⇧⌘Z` |
 
-- **官方网站与全平台支持**：https://www.zhiyuanv.com/software.html
+- **官方网站与全平台支持**：https://www.zhiyuanv.com/inkmap.html

@@ -19,4 +19,4 @@
 ![Inkmap Layouts & Presentation Demo](https://www.zhiyuanv.com/assets/inkmap/demo-layouts-en.gif)
 
 - **Shortcuts**: `Tab` (child), `Enter` (sibling), `Shift+Tab` (parent), `⌘V` / `Ctrl+V` (paste screenshot), `⌘↑/↓` (move), `⌘E` (edit Markdown/Mermaid source), `⌘F` (find & replace), `⌘S` (save).
-- **Website**: https://www.zhiyuanv.com/software.html?lang=en
+- **Website**: https://www.zhiyuanv.com/inkmap.html?lang=en

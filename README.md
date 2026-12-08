@@ -6,14 +6,14 @@
 
   <p>
     <a href="https://www.zhiyuanv.com/inkmap.html"><img src="https://img.shields.io/badge/⚡_在线免安装试玩-Live_Playground-2563eb?style=for-the-badge" alt="Live Playground" /></a>
-    <a href="https://www.zhiyuanv.com/software.html#desktop"><img src="https://img.shields.io/badge/🖥️_桌面端下载-macOS_·_Win_·_Linux-0f172a?style=for-the-badge" alt="Desktop App" /></a>
+    <a href="https://www.zhiyuanv.com/inkmap.html#desktop"><img src="https://img.shields.io/badge/🖥️_桌面端下载-macOS_·_Win_·_Linux-0f172a?style=for-the-badge" alt="Desktop App" /></a>
     <a href="https://open-vsx.org/extension/inkmap/inkmap-vscode"><img src="https://img.shields.io/open-vsx/v/inkmap/inkmap-vscode?style=for-the-badge&label=Cursor%20%2F%20Open%20VSX&color=059669" alt="Open VSX" /></a>
     <a href="https://marketplace.visualstudio.com/items?itemName=inkmap.inkmap-vscode"><img src="https://img.shields.io/visual-studio-marketplace/v/inkmap.inkmap-vscode?style=for-the-badge&label=VS%20Code&color=0284c7" alt="VS Code Marketplace" /></a>
     <a href="https://www.npmjs.com/package/inkmap-mcp"><img src="https://img.shields.io/npm/v/inkmap-mcp?style=for-the-badge&label=npm%20MCP&color=cb3837" alt="npm inkmap-mcp" /></a>
   </p>
 
   <p>
-    <a href="#简体中文"><strong>简体中文</strong></a> · <a href="#english"><strong>English</strong></a> · <a href="https://www.zhiyuanv.com/inkmap.html"><strong>在线体验台</strong></a> · <a href="https://www.zhiyuanv.com/software.html#desktop"><strong>独立桌面端</strong></a> · <a href="https://www.zhiyuanv.com/software.html#inkmap-pricing"><strong>Pro 终身版</strong></a>
+    <a href="#简体中文"><strong>简体中文</strong></a> · <a href="#english"><strong>English</strong></a> · <a href="https://www.zhiyuanv.com/inkmap.html"><strong>在线体验台</strong></a> · <a href="https://www.zhiyuanv.com/inkmap.html#desktop"><strong>独立桌面端</strong></a> · <a href="https://www.zhiyuanv.com/software.html#inkmap-pricing"><strong>Pro 终身版</strong></a>
   </p>
 </div>
 
@@ -56,7 +56,7 @@ brew install --cask zhiyuanvision-lang/tap/inkmap
 | 所在平台 | 安装渠道 | 3 秒打开导图的操作方式 |
 | :--- | :--- | :--- |
 | **Cursor / VS Code / Windsurf / VSCodium** | 扩展商店直接搜索 **`Inkmap`** 安装 | 打开任意 `.md` 文件，点击**首行顶部 `用 Inkmap 思维导图打开`** 或**编辑器右上角导图图标**即可左右并排联动 |
-| **独立桌面客户端（macOS / Win / Linux）** | 前往 **[官网下载安装包](https://www.zhiyuanv.com/software.html#desktop)** | 无需打开代码编辑器，双击或拖入任意 `.md` 文件即可直接以全屏脑图与三栏工作台打开编辑 |
+| **独立桌面客户端（macOS / Win / Linux）** | 前往 **[官网下载安装包](https://www.zhiyuanv.com/inkmap.html#desktop)** | 无需打开代码编辑器，双击或拖入任意 `.md` 文件即可直接以全屏脑图与三栏工作台打开编辑 |
 | **DeepSeek Harness** | 插件页右上角 `+ 添加插件` 输入 **`dsh-inkmap`** | 预览任意 `.md` 文档时，点击右上角工具栏 **「Inkmap 思维导图」** 即可在右侧分栏交互编辑 |
 | **Claude / Codex / Antigravity** | 运行上方 `npx -y inkmap-mcp@latest install`（或 Claude Code 内执行 `/plugin install inkmap --marketplace zhiyuanvision-lang/InkMap`） | 直接在对话中对 AI 说：*“用 Inkmap 打开 `README.md`”*，面板自动弹出并随 AI 改稿实时刷新 |
 | **Trae / Qoder / 浏览器三栏工作台** | 终端执行 `npx -y inkmap-mcp@latest 你的文档.md`（Trae 也可从 Release 下载 `inkmap.vsix` 安装） | 在浏览器展开「项目目录树 + Markdown 源码 + 交互导图」全屏三栏工作台 |
@@ -139,7 +139,7 @@ brew install --cask zhiyuanvision-lang/tap/inkmap
    - [VS Code Marketplace (`inkmap.inkmap-vscode`)](https://marketplace.visualstudio.com/items?itemName=inkmap.inkmap-vscode) · [Open VSX Registry (`inkmap/inkmap-vscode` for Cursor / Windsurf / VSCodium)](https://open-vsx.org/extension/inkmap/inkmap-vscode)
    - Open any `.md` file and click **`⇄ Open as Inkmap Mind Map`** at line 1 (or the **Mindmap icon** in the top-right editor bar).
 3. **Standalone Desktop App (macOS / Windows / Linux)**:
-   - Download at **[zhiyuanv.com/software.html#desktop](https://www.zhiyuanv.com/software.html#desktop)** — open and edit `.md` mind maps directly without launching an IDE.
+   - Download at **[zhiyuanv.com/inkmap.html#desktop](https://www.zhiyuanv.com/inkmap.html#desktop)** — open and edit `.md` mind maps directly without launching an IDE.
 4. **Zero-install browser playground**: Try it live at **[zhiyuanv.com/inkmap.html](https://www.zhiyuanv.com/inkmap.html?lang=en)**.
 
 ### Features

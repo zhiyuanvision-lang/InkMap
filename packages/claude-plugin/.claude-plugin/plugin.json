@@ -1,14 +1,14 @@
 {
   "name": "inkmap",
   "displayName": "Markdown Mindmap · Inkmap",
-  "version": "0.3.35",
+  "version": "0.3.36",
   "description": "Turn long, messy AI Markdown into a clear, editable mind map & visual Mermaid flowchart.",
   "author": {
     "name": "Zhiyuan Vision",
     "email": "contact@zhiyuanv.com",
     "url": "https://zhiyuanv.com"
   },
-  "homepage": "https://zhiyuanv.com/software.html",
+  "homepage": "https://zhiyuanv.com/inkmap.html",
   "documentationUrl": "https://zhiyuanv.com/inkmap.html",
   "privacyPolicyUrl": "https://zhiyuanv.com/software.html#privacy",
   "termsOfServiceUrl": "https://zhiyuanv.com/software.html#terms",
