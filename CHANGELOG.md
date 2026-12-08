@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.3.37
+
+- **DeepSeek Harness: just ask for a mind map**: Inkmap now registers a skill with Harness. Ask for a mind map, outline, flowchart or architecture diagram (or type `/inkmap`) and the agent writes the Markdown file and hands it over; one click opens it as an editable map.
+- **DeepSeek Harness: clearer entry points**: the button beside a `.md` file now reads "Mind map" instead of "+ Inkmap". Closing the welcome prompt on an empty screen, or trying the demo, no longer hides the offer for your own files.
+- **Gentler trial-expiry reminder**: in DeepSeek Harness and VS Code / Cursor the reminder now comes back at most every 3 days instead of being silenced for good after one view, with a "Don't remind" button to turn it off.
+- Anonymous usage counts in DeepSeek Harness now include which entry point opened a map (see the licence).
+
 ## 0.3.36
 
 - **A home page of its own**: the project page and desktop download links now point to https://www.zhiyuanv.com/inkmap.html.
