@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.3.38
+
+- Store listings now share one source (`listing.json`): the title "Markdown Mindmap · Inkmap", core capabilities, and the same search keywords on every host.
+- Entry points are easier to find in DeepSeek Harness, Antigravity and Cursor.
+- A failed store submission no longer stops the rest of the release. The Mac App Store icon is 1024px.
+
 ## 0.3.37
 
 - **DeepSeek Harness: just ask for a mind map**: Inkmap now registers a skill with Harness. Ask for a mind map, outline, flowchart or architecture diagram (or type `/inkmap`) and the agent writes the Markdown file and hands it over; one click opens it as an editable map.

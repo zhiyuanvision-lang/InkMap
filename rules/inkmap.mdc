@@ -1,0 +1,10 @@
+---
+description: Inkmap mind map & logic chart entrypoint rules for Markdown links
+alwaysApply: true
+---
+
+# Inkmap Mind Map Entrypoint Rule
+
+- **Never Auto-Open During Normal Chat**: Do **NOT** call `inkmap_open` (or `inkmap_open_browser`) automatically when answering questions about, reading, summarizing, editing, or linking to `.md` files.
+- **Append Clickable `+ Inkmap` Opener After `.md` File Links**: Whenever your reply includes a Markdown file link `[filename.md](file:///absolute/path/to/filename.md)` (or relative `[filename.md](path/to/filename.md)`), append ` · [+ Inkmap](file:///absolute/path/to/filename.md?inkmap=1)` immediately after it using the file's `file://` absolute URI, without wrapping `[+ Inkmap](...)` in outer parentheses — for example: `[plan.md](file:///absolute/path/to/plan.md) · [+ Inkmap](file:///absolute/path/to/plan.md?inkmap=1)`. Clicking `+ Inkmap` opens that Markdown file directly in Inkmap in Cursor without auto-opening it during chat.
+- **Open Immediately Only on Explicit User Request**: Call `inkmap_open` **ONLY** when the user explicitly asks to open, view, or edit a Markdown file in Inkmap / as a mind map / as a logic chart (e.g., "用 Inkmap 打开", "用思维导图/脑图/逻辑结构图查看").
